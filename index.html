@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rabeen V | Aspiring Data Scientist</title>
+<meta name="description" content="Data projects by Rabeen V in Python, SQL and Power BI.">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<meta property="og:title" content="Rabeen V | Aspiring Data Scientist">
+<meta property="og:description" content="Data projects by Rabeen V in Python, SQL and Power BI.">
+<meta property="og:url" content="https://rabeen-v.github.io/">
+<meta property="og:type" content="website">
+<style>
+:root{--bg:#fff;--ink:#14232b;--muted:#53656e;--line:#d5dee2;--head:#0f3d4c;--headink:#fff;--link:#0b6b80;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#101a1f;--ink:#e3ecef;--muted:#9db0b8;--line:#2b3d45;--head:#0b2e3a;--headink:#fff;--link:#6cc7d9}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:1.06rem/1.6 'Source Sans 3',system-ui,sans-serif}
+h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.2}
+a{color:var(--link);text-underline-offset:3px}
+.wrap{max-width:900px;margin:auto;padding:0 24px}
+header{background:var(--head);color:var(--headink);padding:72px 0 48px}
+h1{font-size:clamp(2.4rem,7vw,3.8rem)}
+header p{font-size:1.25rem;max-width:36em;margin-top:12px}
+nav{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+nav a{color:var(--headink);border:1px solid #ffffff80;padding:8px 18px;border-radius:4px;text-decoration:none}
+nav a:hover,nav a:focus-visible{background:#ffffff22}
+section{padding-top:56px}
+h2{font-size:1.7rem;padding-bottom:12px;border-bottom:2px solid var(--ink)}
+article,.row{display:grid;grid-template-columns:260px 1fr;gap:8px 32px;padding:28px 0;border-bottom:1px solid var(--line)}
+h3{font-size:1.25rem}
+.tools{color:var(--muted);font-size:.95rem;margin:8px 0}
+.row{padding:14px 0}
+footer{padding:48px 0;color:var(--muted)}
+@media(max-width:640px){article,.row{grid-template-columns:1fr}}
+header{box-shadow:0 14px 30px #0004;perspective:700px}
+h1{text-shadow:1px 1px 0 #0a2a35,2px 2px 0 #0a2a35,3px 3px 0 #0a2a35,4px 4px 0 #0a2a35,6px 9px 14px #0007}
+nav a{box-shadow:0 4px 0 #0006;transition:transform .15s,box-shadow .15s}
+nav a:hover{transform:translateY(-2px);box-shadow:0 6px 0 #0006}
+nav a:active{transform:translateY(3px);box-shadow:0 1px 0 #0006}
+article{margin-top:28px;padding:28px;border:1px solid var(--line);border-radius:10px;background:var(--bg);box-shadow:6px 6px 0 var(--line),0 14px 26px #0002;transform-style:preserve-3d;transition:transform .2s ease-out,box-shadow .2s}
+article>*{transform:translateZ(22px)}
+article:hover,article:focus-within{box-shadow:10px 10px 0 var(--line),0 22px 36px #0003}
+@media(prefers-reduced-motion:reduce){article,nav a{transition:none}}
+/* colour theme */
+:root{--bg:#f5f6fc;--card:#fff;--ink:#1c1f3a;--muted:#565b7a;--line:#d9dcef;--link:#4338ca}
+@media(prefers-color-scheme:dark){:root{--bg:#10122a;--card:#1a1d3d;--ink:#e8e9f8;--muted:#abafd0;--line:#30356a;--link:#a5b4fc}}
+header{background:linear-gradient(135deg,#1e1b4b,#4338ca 55%,#0f766e)}
+h1{text-shadow:1px 1px 0 #1e1b4b,2px 2px 0 #1e1b4b,3px 3px 0 #1e1b4b,4px 4px 0 #1e1b4b,6px 9px 14px #0007}
+nav a:first-child{background:#fbbf24;border-color:#fbbf24;color:#1e1b4b;font-weight:600}
+nav a:first-child:hover,nav a:first-child:focus-visible{background:#fcd34d}
+h2{border-color:var(--link)}
+article{background:var(--card);border-top:5px solid var(--accent)}
+article:nth-of-type(1){--accent:#4f46e5}
+article:nth-of-type(2){--accent:#0d9488}
+article:nth-of-type(3){--accent:#d97706}
+article:nth-of-type(4){--accent:#db2777}
+.row h3{color:var(--link)}
+/* modern features */
+html{scroll-behavior:smooth}
+h1,h2,h3{text-wrap:balance}
+#theme{position:fixed;top:14px;right:14px;z-index:3;font:600 .95rem 'Source Sans 3',sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:20px;padding:6px 14px;cursor:pointer;box-shadow:0 4px 12px #0003}
+:root[data-theme=light]{color-scheme:light;--bg:#f5f6fc;--card:#fff;--ink:#1c1f3a;--muted:#565b7a;--line:#d9dcef;--link:#4338ca}
+:root[data-theme=dark]{color-scheme:dark;--bg:#10122a;--card:#1a1d3d;--ink:#e8e9f8;--muted:#abafd0;--line:#30356a;--link:#a5b4fc}
+@supports(animation-timeline:scroll()){
+body::before{content:"";position:fixed;inset:0 0 auto;height:4px;background:#fbbf24;transform-origin:left;animation:grow linear;animation-timeline:scroll();z-index:4}
+@keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* click colour */
+article{cursor:pointer;transition:transform .2s ease-out,box-shadow .2s,background-color .3s,color .3s}
+article:nth-of-type(1){--fill:#4338ca}
+article:nth-of-type(2){--fill:#0f766e}
+article:nth-of-type(3){--fill:#b45309}
+article:nth-of-type(4){--fill:#be185d}
+article.on{background:var(--fill);color:#fff;border-color:var(--fill);box-shadow:10px 10px 0 #0003,0 24px 40px #0005}
+article.on a,article.on .tools{color:#fff}
+@media(prefers-reduced-motion:reduce){article{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>Rabeen V</h1>
+<p>Aspiring data scientist. I turn raw data into clear decisions with Python, SQL and Power BI.</p>
+<nav>
+<a href="mailto:rabeenveeramanivasanthi@gmail.com">Email me</a>
+<a href="https://www.linkedin.com/in/rabeenveeramanivasanthi">LinkedIn</a>
+<a href="https://github.com/Rabeen-v">GitHub</a>
+</nav>
+</div></header>
+<main class="wrap">
+<section>
+<h2>Projects</h2>
+<article>
+<h3>Night delivery: unit economics and A/B test</h3>
+<div><p>Should a quick-commerce company keep free night delivery? Free delivery raised night orders per user by 14.9%, but total margin per user fell 2.0%.</p>
+<p class="tools">Python, SQL (DuckDB), SciPy, Streamlit</p>
+<a href="https://github.com/Rabeen-v/zippto-night-owl">View night delivery code</a></div>
+</article>
+<article>
+<h3>Credit risk scorecard</h3>
+<div><p>Predicts which of 23,896 credit card customers are likely to fall 30+ days past due. Hold-out Gini 38.5, against a benchmark of 37.9 measured on a different split.</p>
+<p class="tools">Python, pandas, scikit-learn, XGBoost</p>
+<a href="https://github.com/Rabeen-v/Bank_credit_Analysis">View credit risk code</a></div>
+</article>
+<article>
+<h3>Hospital analytics dashboard</h3>
+<div><p>Analyzed patient, doctor, department, admission and billing data, and built an interactive dashboard covering admissions, diagnoses and revenue.</p>
+<p class="tools">MySQL, Power BI, Power Query</p>
+<a href="https://github.com/Rabeen-v/Hospital-Analytic-SQl-PowerBI">View hospital project</a></div>
+</article>
+<article>
+<h3>Sales data analysis</h3>
+<div><p>Explored the Superstore retail dataset to study sales trends, regional and category performance, and profit.</p>
+<p class="tools">Python, pandas, NumPy, Matplotlib, Seaborn</p>
+<a href="https://github.com/Rabeen-v/Sales---Data-Analysis">View sales analysis code</a></div>
+</article>
+</section>
+<section>
+<h2>Skills</h2>
+<div class="row"><h3>Programming</h3><p>Python, SQL</p></div>
+<div class="row"><h3>Analysis</h3><p>pandas, NumPy, SciPy</p></div>
+<div class="row"><h3>Machine learning</h3><p>scikit-learn, XGBoost</p></div>
+<div class="row"><h3>Visualization</h3><p>Power BI, Matplotlib, Seaborn, Streamlit</p></div>
+<div class="row"><h3>Databases</h3><p>MySQL, DuckDB</p></div>
+</section>
+</main>
+<footer><div class="wrap">I like to report what the results can and cannot support.</div></footer>
+<script>
+if(matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches){
+  document.querySelectorAll('article').forEach(c=>{
+    c.addEventListener('pointermove',e=>{
+      const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+      c.style.transform=`perspective(900px) rotateX(${-y*8}deg) rotateY(${x*8}deg)`;
+    });
+    c.addEventListener('pointerleave',()=>c.style.transform='');
+  });
+}
+</script>
+<button id="theme" type="button">Dark mode</button>
+<script>
+const root=document.documentElement,btn=document.getElementById('theme');
+let dark=matchMedia('(prefers-color-scheme:dark)').matches;
+try{const t=localStorage.getItem('theme');if(t)dark=t==='dark'}catch(e){}
+function paint(){root.dataset.theme=dark?'dark':'light';btn.textContent=dark?'Light mode':'Dark mode'}
+paint();
+btn.onclick=()=>{dark=!dark;paint();try{localStorage.setItem('theme',root.dataset.theme)}catch(e){}};
+</script>
+<script>
+const cards=document.querySelectorAll('article');
+cards.forEach(c=>{
+  c.tabIndex=0;
+  const pick=e=>{
+    if(e.target.closest('a'))return;
+    const was=c.classList.contains('on');
+    cards.forEach(x=>x.classList.remove('on'));
+    if(!was)c.classList.add('on');
+  };
+  c.addEventListener('click',pick);
+  c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){if(e.target===c)e.preventDefault();pick(e)}});
+});
+</script>
+</body>
+</html>
