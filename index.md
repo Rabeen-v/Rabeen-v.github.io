@@ -1,6 +1,6 @@
 ---
 title: Rabeen V
---- Python, SQL, Machine Learning
+---
 
 ## About Me
 I work on data science problems from raw data to a decision: cleaning, analysis, modelling and dashboards. My projects cover credit risk, A/B testing and sales and hospital data. I like to report what the results can and cannot support.
@@ -25,4 +25,4 @@ XGBoost model with a hold-out Gini of 38.5, comparable to the 37.9 benchmark.
 Python, SQL, pandas, scikit-learn, XGBoost, statsmodels, Streamlit, Power BI
 
 ## Contact
-[Email](mailto:YOUR_EMAIL) | [LinkedIn](YOUR_LINKEDIN) | [GitHub](https://github.com/Rabeen-v)
+[GitHub](https://github.com/Rabeen-v)
