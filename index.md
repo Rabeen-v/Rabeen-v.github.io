@@ -1,5 +1,6 @@
-# Rabeen V
-Data Scientist | Python, SQL, Machine Learning
+---
+title: Rabeen V
+--- Python, SQL, Machine Learning
 
 ## About Me
 I work on data science problems from raw data to a decision: cleaning, analysis, modelling and dashboards. My projects cover credit risk, A/B testing and sales and hospital data. I like to report what the results can and cannot support.
